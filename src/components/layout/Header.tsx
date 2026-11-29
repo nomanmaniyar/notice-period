@@ -1,4 +1,4 @@
-import { CalendarCheck2 } from "lucide-react";
+import { BrandLogo } from "./BrandLogo";
 import { ThemeToggle } from "./ThemeToggle";
 
 export function Header() {
@@ -7,11 +7,9 @@ export function Header() {
       <div className="mx-auto flex h-12 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
         <a
           href="#"
-          className="group inline-flex items-center gap-2 rounded-lg py-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+          className="group inline-flex items-center gap-2.5 rounded-lg py-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
         >
-          <span className="flex size-7 items-center justify-center rounded-lg border border-primary/20 bg-primary/10 text-primary transition-colors group-hover:bg-primary/15">
-            <CalendarCheck2 className="size-3.5" aria-hidden="true" />
-          </span>
+          <BrandLogo className="size-7 shadow-2xs transition-transform duration-150 group-hover:scale-[1.03]" />
           <span className="text-sm font-semibold tracking-tight text-heading">
             NoticePeriod
           </span>

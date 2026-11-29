@@ -1,7 +1,8 @@
 "use client";
 
 import * as React from "react";
-import { CalendarCheck2, X } from "lucide-react";
+import { X } from "lucide-react";
+import { BrandLogo } from "./BrandLogo";
 
 type InfoDialogKind = "privacy" | "disclaimer" | null;
 
@@ -28,9 +29,7 @@ export function Footer() {
         <div className="flex flex-col justify-between gap-6 sm:flex-row sm:items-center">
           <div className="space-y-1.5">
             <div className="inline-flex items-center gap-2">
-              <span className="flex size-7 items-center justify-center rounded-lg border border-primary/20 bg-primary/10 text-primary">
-                <CalendarCheck2 className="size-3.5" aria-hidden="true" />
-              </span>
+              <BrandLogo className="size-6" />
               <span className="text-sm font-semibold text-heading">
                 NoticePeriod
               </span>
